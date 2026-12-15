@@ -18836,7 +18836,10 @@ function n4() {
               ]
             }
           ),
-          bd && /* @__PURE__ */ n.jsx("small", { children: "Account access is currently invite-only." }),
+          /* @__PURE__ */ n.jsxs("small", { className: "login-notice", children: [
+            bd && "Account access is currently invite-only. ",
+            "Eukleia uses your ChatGPT account ID, email and optional name to identify your profile. Trades and preferences stay in this browser."
+          ] }),
           /* @__PURE__ */ n.jsx("div", { className: "login-divider", children: "GUEST ACCESS" }),
           /* @__PURE__ */ n.jsx("button", { className: "login-provider", onClick: () => E(r || "Alex"), children: r ? "Open demo" : "Try demo" })
         ] }),

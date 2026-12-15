@@ -532,3 +532,4 @@ details p { margin: 12px 0 2px; }
   .menu-toggle span::before, .menu-toggle span::after { transition:transform .2s; }
   .header::before, .header-actions, .header-menu { transition:opacity .22s,transform .22s,visibility .22s,background-color .22s,border-color .22s; }
 }
+.login-notice {display:block;color:var(--muted);font-size:.77rem;line-height:1.55}
