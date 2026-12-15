@@ -533,3 +533,12 @@ details p { margin: 12px 0 2px; }
   .header::before, .header-actions, .header-menu { transition:opacity .22s,transform .22s,visibility .22s,background-color .22s,border-color .22s; }
 }
 .login-notice {display:block;color:var(--muted);font-size:.77rem;line-height:1.55}
+.login-panel form {gap:24px}
+.login-panel .login-divider {margin:8px 0}
+.login-panel .login-providers {gap:9px}
+.login-panel :disabled {opacity:.55;cursor:not-allowed}
+.login-panel .login-notice {margin-top:12px;text-align:center}
+.login-panel .login-bottom {margin-top:14px}
+.login-panel .login-message {margin:12px 0 22px}
+.login-guests {display:flex;justify-content:center;gap:18px;margin-top:14px}
+.login-panel form+.login-link {display:block;margin:14px auto}
