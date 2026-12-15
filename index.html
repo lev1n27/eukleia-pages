@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151320">
+  <meta name="description" content="Eukleia is a Solana trading app with a social feed, a portfolio, and post-quantum signatures.">
+  <link rel="icon" href="eukleia-logo.jpg">
+  <link rel="apple-touch-icon" href="eukleia-logo.jpg">
+  <title>Eukleia — Trade on Solana</title>
+  <link rel="preload" href="fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=ac73071488c8">
+  <link rel="stylesheet" href="hero-assets/grid-hero.css?v=f9933bbacb22">
+  <script src="app.js?v=a2e678c20156" defer></script>
+  <script type="module" src="hero-assets/grid-hero.js?v=b2e8e0bff2aa"></script>
+</head>
+<body>
+  <header class="header wrap">
+    <a class="brand" href="#top">
+      <svg class="header-symbol" viewBox="147 164 702 702" aria-hidden="true" fill="#faf9ff">
+        <path d="M197 662C135 570 144 421 214 328C264 261 337 228 399 237C435 241 446 269 417 292C348 350 344 417 360 509C368 555 400 608 380 646C353 701 248 706 197 662Z"/>
+        <path d="M539 165C639 154 794 247 831 379C853 457 833 523 805 557C787 579 756 575 751 544C734 442 658 396 551 373C491 360 461 350 453 313C441 254 486 187 539 165Z"/>
+        <path d="M799 710C748 813 610 881 488 861C417 849 354 804 330 749C314 715 335 692 365 703C454 736 526 705 612 613C654 567 684 547 726 566C774 587 808 650 799 710Z"/>
+      </svg>
+      Eukleia
+    </a>
+    <button type="button" class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
+    <div id="primary-nav" class="header-actions">
+      <nav class="header-menu" aria-label="Main navigation">
+        <a href="#theses">Feed</a>
+        <a href="#features">Features</a>
+        <a href="#networks">Networks</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button type="button" class="button header-login" data-profile aria-haspopup="dialog" aria-controls="registration">Login</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid" id="data-grid-hero" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 id="hero-title">Eukleia</h1>
+        <p class="hero-slogan">Trade with confidence.</p>
+      </div>
+    </section>
+
+    <section class="security section wrap" id="security" aria-labelledby="security-title">
+      <div class="security-art" aria-hidden="true">
+        <div class="security-art-key"><img src="security-key-matte.webp" alt="" width="550" height="578" decoding="async"></div>
+        <div class="security-art-coin"><img src="security-coin-solana.webp" alt="" width="500" height="500" decoding="async"></div>
+        <div class="security-art-safe"><img src="security-safe-matte.webp" alt="" width="1254" height="1254" decoding="async"></div>
+        <div class="security-art-phone"><img src="security-keeper-phone.png" alt="" width="724" height="1236" decoding="async"></div>
+      </div>
+      <div class="section-copy security-copy">
+        <p class="label">Wallet security</p>
+        <h2 id="security-title">Built for a<br>post-quantum future.</h2>
+        <p>Eukleia’s planned Solana vault uses ML-DSA signatures to authorize trades. This signature standard is designed to resist attacks from future quantum computers. Signing is designed to happen on your trusted device.</p>
+      </div>
+    </section>
+
+    <div id="features"><div id="features-root"></div></div>
+
+    <div id="networks-root"></div>
+
+    <section class="theses section wrap" id="theses" aria-labelledby="theses-title">
+      <div class="theses-heading">
+        <p class="label">Sample posts</p>
+        <h2 id="theses-title">What traders are talking about</h2>
+        <p>Trade ideas, market observations, and conversations about crypto.</p>
+      </div>
+      <div class="theses-stage">
+        <div class="theses-world">
+          <div class="theses-track">
+            <div class="theses-group">
+              <article class="thesis">
+                <header><span class="thesis-avatar" aria-hidden="true">M</span><span>@mira</span><span class="thesis-topic">SOL</span></header>
+                <h3>What would change my mind on SOL</h3>
+                <p>I’m tracking DEX volume and how many wallets come back the following week to see if the uptick lasts.</p>
+              </article>
+              <article class="thesis">
+                <header><span class="thesis-avatar" aria-hidden="true">R</span><span>@relaynotes</span><span class="thesis-topic">Analysis</span></header>
+                <h3>I compared three swap routes</h3>
+                <p>I compared the minimum I’d receive and the execution time. The route with the lowest fee landed in the middle.</p>
+              </article>
+              <article class="thesis">
+                <header><span class="thesis-avatar" aria-hidden="true">N</span><span>@nord</span><span class="thesis-topic">Markets</span></header>
+                <h3>How I read the 24-hour recap</h3>
+                <p>I start with tokens where price and volume rose together. A jump on thin liquidity gets a closer look.</p>
+              </article>
+            </div>
+          </div>
+          <div class="theses-track">
+            <div class="theses-group">
+              <article class="thesis">
+                <header><span class="thesis-avatar" aria-hidden="true">A</span><span>@alma</span><span class="thesis-topic">Security</span></header>
+                <h3>I tested wallet recovery</h3>
+                <p>I ran through it with an empty test wallet. The most important step was checking the address after recovery.</p>
+              </article>
+              <article class="thesis">
+                <header><span class="thesis-avatar" aria-hidden="true">K</span><span>@kaito</span><span class="thesis-topic">JUP</span></header>
+                <h3>What I’m watching on Jupiter</h3>
+                <p>I’m watching how its share of swaps changes week to week. One spike in volume tells me very little.</p>
+              </article>
+              <article class="thesis">
+                <header><span class="thesis-avatar" aria-hidden="true">V</span><span>@vera</span><span class="thesis-topic">Journal</span></header>
+                <h3>I reread my old trade ideas</h3>
+                <p>Before I trade, I write down what would make me change my mind. A week later, I check what actually happened.</p>
+              </article>
+            </div>
+          </div>
+          <div class="theses-track">
+            <div class="theses-group">
+              <article class="thesis">
+                <header><span class="thesis-avatar" aria-hidden="true">S</span><span>@sora</span><span class="thesis-topic">Learn</span></header>
+                <h3>Why swap quotes change</h3>
+                <p>I compared quotes for the same pair at different sizes. The bigger order moved the price more because the pool was shallow.</p>
+              </article>
+              <article class="thesis">
+                <header><span class="thesis-avatar" aria-hidden="true">O</span><span>@orbit</span><span class="thesis-topic">Solana</span></header>
+                <h3>Why I use Devnet</h3>
+                <p>I use test funds to check which address receives the tokens and what the wallet shows if the swap fails.</p>
+              </article>
+              <article class="thesis">
+                <header><span class="thesis-avatar" aria-hidden="true">L</span><span>@lina</span><span class="thesis-topic">Markets</span></header>
+                <h3>Breaking down a red day</h3>
+                <p>I separated price moves from deposits and withdrawals. That made it easier to see which positions fell the most.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section wrap" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <div>
+        <details><summary>Can I trade now?</summary><p>You can try the interface in this demo. The wallet and swap prototype is planned for Solana Devnet.</p></details>
+        <details><summary>Do I have to enter a key to trade?</summary><p>The app will sign your buys and sells on a trusted device. You’ll only need your recovery code when restoring your wallet.</p></details>
+        <details><summary>Where do the proceeds go when I sell?</summary><p>USDC proceeds will go back to the same Eukleia wallet.</p></details>
+      </div>
+    </section>
+
+    <footer class="footer wrap">
+      <a class="brand" href="#top"><img class="mark" src="eukleia-logo.jpg" alt="">Eukleia</a>
+      <span>A trading app demo for Solana</span>
+    </footer>
+  </main>
+
+  <dialog id="trade-demo" class="trade-card" aria-labelledby="demo-heading">
+    <form method="dialog">
+      <h2 id="demo-heading">Trade demo</h2>
+      <button aria-label="Close trade demo">×</button>
+    </form>
+    <div class="switch" aria-label="Trade direction">
+      <button type="button" class="active" data-direction="buy" aria-pressed="true">Buy</button>
+      <button type="button" data-direction="sell" aria-pressed="false">Sell</button>
+    </div>
+    <div class="quote-row">
+      <label for="amount">You pay</label>
+      <input type="text" inputmode="decimal" id="amount" value="100" maxlength="18">
+      <span class="currency" id="from">USDC</span>
+    </div>
+    <div class="quote-row">
+      <label for="minimum">Minimum received</label>
+      <output id="minimum" for="amount">0.6650</output>
+      <span class="currency" id="to">SOL</span>
+    </div>
+    <p class="muted hint">Illustrative exchange rate.</p>
+  </dialog>
+
+  <dialog id="registration" aria-label="Eukleia account">
+    <div id="login-root" tabindex="-1" autofocus></div>
+  </dialog>
+</body>
+</html>
