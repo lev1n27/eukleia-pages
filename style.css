@@ -199,7 +199,9 @@ h2 { font-size: clamp(2.15rem, 4.7vw, 4.2rem); line-height: 1.03; font-weight: 6
 .thesis footer span {gap:3px}
 .thesis footer b {padding:7px 10px;border-radius:10px;background:#6756ee;color:white}
 .thesis footer span:nth-child(3) svg {color:#ff484e;fill:currentColor}
-.theses-stage:hover .theses-track {animation-play-state:paused}
+@media (hover:hover) {
+  .theses-enhanced .theses-track:hover {animation-play-state:paused}
+}
 @media (max-width:1050px) {
   .thesis {padding:12px}
   .thesis footer span:nth-child(4) {display:none}
@@ -265,18 +267,23 @@ details { border-bottom: 1px solid var(--line); padding: 15px 0; }
 details:first-child { border-top: 1px solid var(--line); }
 summary { cursor: pointer; }
 details p { margin: 12px 0 2px; }
-.footer {border-top:1px solid var(--line);color:var(--muted)}
-.footer-main {display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:30px;padding:52px 0;font-size:.93rem}
+.footer {background:color-mix(in srgb,var(--bg) 72%,black);color:var(--muted)}
+.footer-main {display:grid;grid-template-columns:2.6fr repeat(4,1fr);column-gap:clamp(16px,3vw,48px);padding-block:52px 64px;font-size:.88rem;line-height:1.45}
 .footer-main .brand,.footer-main b {color:var(--text)}
-.footer-main p {margin:12px 0}
-.footer-main nav {display:grid;gap:14px;align-content:start}
-.footer-main .button {align-self:start;justify-self:start}
-.footer-base {border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0;font-size:.84rem}
-@media(max-width:760px) {
-  .footer-main {grid-template-columns:1fr 1fr;padding:28px 0}
+.footer-main .brand {font-size:1.65rem;line-height:1}
+.footer-main .header-symbol {width:32px}
+.footer-main p {margin:10px 0 4px}
+.footer-main small {display:block;font-size:.78rem}
+.footer-main nav {display:flex;flex-direction:column;align-items:flex-start;gap:15px}
+.footer-main b {margin:5px 0 3px;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}
+.footer-main .button {margin-top:20px;min-height:38px;padding:8px 15px;font-size:.84rem;color:var(--text);border-color:var(--line)}
+@media(max-width:950px) {
+  .footer-main {grid-template-columns:repeat(4,1fr);row-gap:32px;padding-block:38px}
   .footer-main>div {grid-column:1/-1}
-  .footer-base {flex-wrap:wrap}
-  .footer-base span+span {order:3;width:100%}
+}
+@media(max-width:640px) {
+  .footer-main {grid-template-columns:1fr 1fr}
+  .footer-main nav {gap:12px}
 }
 
 #registration {
@@ -405,7 +412,7 @@ details p { margin: 12px 0 2px; }
   .hero { min-height: max(480px, 100svh); padding-top: 80px; }
   .section { padding-block: 51px; }
   .faq { grid-template-columns: 1fr; gap: 24px; }
-  .footer { padding-block: 18px; }
+
 }
 @media (max-width: 370px) {
   .wrap { width: calc(100% - 24px); }

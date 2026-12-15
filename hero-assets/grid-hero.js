@@ -9015,7 +9015,7 @@ function Ig() {
       "Your trades."
     ] }),
     /* @__PURE__ */ n.jsxs("div", { className: "feature-grid", children: [
-      /* @__PURE__ */ n.jsxs("article", { className: "feature-swap", children: [
+      /* @__PURE__ */ n.jsxs("article", { className: "feature-swap", id: "trade-posts", children: [
         /* @__PURE__ */ n.jsx("h3", { children: "Trade from posts" }),
         /* @__PURE__ */ n.jsx("p", { children: "Buy tokens right in your feed." }),
         /* @__PURE__ */ n.jsxs("div", { className: "feature-post", id: "eukleia-post", children: [
@@ -9054,12 +9054,12 @@ function Ig() {
           /* @__PURE__ */ n.jsx("output", { role: "status", children: g })
         ] })
       ] }),
-      /* @__PURE__ */ n.jsxs("article", { className: "feature-coins", children: [
+      /* @__PURE__ */ n.jsxs("article", { className: "feature-coins", id: "transfers", children: [
         /* @__PURE__ */ n.jsx("h3", { children: "Send & receive" }),
         /* @__PURE__ */ n.jsx("p", { children: "Transfer tokens and USDC right inside Eukleia." }),
         /* @__PURE__ */ n.jsx(Dg, {})
       ] }),
-      /* @__PURE__ */ n.jsxs("article", { className: "feature-vault", children: [
+      /* @__PURE__ */ n.jsxs("article", { className: "feature-vault", id: "fund-wallet", children: [
         /* @__PURE__ */ n.jsx("h3", { children: "Fund your wallet" }),
         /* @__PURE__ */ n.jsxs("p", { children: [
           "Swap ",

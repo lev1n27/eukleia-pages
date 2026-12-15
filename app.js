@@ -137,3 +137,13 @@ for (const event of ['scroll', 'resize', 'load', 'hashchange']) {
   window.addEventListener(event, scheduleHeader);
 }
 updateHeader();
+
+function openFaqAnswer(hash) {
+  const answer = document.getElementById(hash.slice(1));
+  if (answer?.matches(".faq details")) answer.open = true;
+}
+document.querySelectorAll('.footer a[href^="#faq-"]').forEach(link => {
+  link.addEventListener("click", () => openFaqAnswer(link.hash));
+});
+window.addEventListener("hashchange", () => openFaqAnswer(location.hash));
+openFaqAnswer(location.hash);
