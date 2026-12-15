@@ -1,5 +1,5 @@
 const dialog = document.querySelector('#registration');
-const profileButtons = document.querySelectorAll('[data-profile]');
+const profileButtons = document.querySelectorAll('[data-profile], [data-open-demo]');
 for (const button of profileButtons) {
   button.addEventListener('click', () => {
     if (button.closest('.menu-open')) menuToggle.focus({ preventScroll: true });
@@ -48,20 +48,6 @@ for (const button of directionButtons) {
     }
     showQuote();
   });
-}
-
-const theses = document.querySelector('.theses');
-if (theses) {
-  for (const track of theses.querySelectorAll('.theses-track')) {
-    const group = track.firstElementChild;
-    for (let index = 0; index < 3; index += 1) {
-      const copy = group.cloneNode(true);
-      copy.classList.add('theses-copy');
-      copy.setAttribute('aria-hidden', 'true');
-      track.append(copy);
-    }
-  }
-  theses.classList.add('theses-enhanced');
 }
 
 const siteHeader = document.querySelector('.header');

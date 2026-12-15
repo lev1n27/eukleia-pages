@@ -10,10 +10,10 @@
   <title>Eukleia — Trade on Solana</title>
   <link rel="preload" href="fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=ac73071488c8">
-  <link rel="stylesheet" href="hero-assets/grid-hero.css?v=f9933bbacb22">
-  <script src="app.js?v=a2e678c20156" defer></script>
-  <script type="module" src="hero-assets/grid-hero.js?v=b2e8e0bff2aa"></script>
+  <link rel="stylesheet" href="style.css?v=115af7e1ed7d">
+  <link rel="stylesheet" href="hero-assets/grid-hero.css?v=8b8282564cbd">
+  <script src="app.js?v=7304ab0a7d7d" defer></script>
+  <script type="module" src="hero-assets/grid-hero.js?v=f1e100b21381"></script>
 </head>
 <body>
   <header class="header wrap">
@@ -64,87 +64,40 @@
 
     <div id="networks-root"></div>
 
-    <section class="theses section wrap" id="theses" aria-labelledby="theses-title">
+    <section class="theses theses-enhanced section wrap" id="theses" aria-labelledby="theses-title">
       <div class="theses-heading">
         <p class="label">Sample posts</p>
         <h2 id="theses-title">What traders are talking about</h2>
         <p>Trade ideas, market observations, and conversations about crypto.</p>
       </div>
-      <div class="theses-stage">
-        <div class="theses-world">
-          <div class="theses-track">
-            <div class="theses-group">
-              <article class="thesis">
-                <header><span class="thesis-avatar" aria-hidden="true">M</span><span>@mira</span><span class="thesis-topic">SOL</span></header>
-                <h3>What would change my mind on SOL</h3>
-                <p>I’m tracking DEX volume and how many wallets come back the following week to see if the uptick lasts.</p>
-              </article>
-              <article class="thesis">
-                <header><span class="thesis-avatar" aria-hidden="true">R</span><span>@relaynotes</span><span class="thesis-topic">Analysis</span></header>
-                <h3>I compared three swap routes</h3>
-                <p>I compared the minimum I’d receive and the execution time. The route with the lowest fee landed in the middle.</p>
-              </article>
-              <article class="thesis">
-                <header><span class="thesis-avatar" aria-hidden="true">N</span><span>@nord</span><span class="thesis-topic">Markets</span></header>
-                <h3>How I read the 24-hour recap</h3>
-                <p>I start with tokens where price and volume rose together. A jump on thin liquidity gets a closer look.</p>
-              </article>
-            </div>
-          </div>
-          <div class="theses-track">
-            <div class="theses-group">
-              <article class="thesis">
-                <header><span class="thesis-avatar" aria-hidden="true">A</span><span>@alma</span><span class="thesis-topic">Security</span></header>
-                <h3>I tested wallet recovery</h3>
-                <p>I ran through it with an empty test wallet. The most important step was checking the address after recovery.</p>
-              </article>
-              <article class="thesis">
-                <header><span class="thesis-avatar" aria-hidden="true">K</span><span>@kaito</span><span class="thesis-topic">JUP</span></header>
-                <h3>What I’m watching on Jupiter</h3>
-                <p>I’m watching how its share of swaps changes week to week. One spike in volume tells me very little.</p>
-              </article>
-              <article class="thesis">
-                <header><span class="thesis-avatar" aria-hidden="true">V</span><span>@vera</span><span class="thesis-topic">Journal</span></header>
-                <h3>I reread my old trade ideas</h3>
-                <p>Before I trade, I write down what would make me change my mind. A week later, I check what actually happened.</p>
-              </article>
-            </div>
-          </div>
-          <div class="theses-track">
-            <div class="theses-group">
-              <article class="thesis">
-                <header><span class="thesis-avatar" aria-hidden="true">S</span><span>@sora</span><span class="thesis-topic">Learn</span></header>
-                <h3>Why swap quotes change</h3>
-                <p>I compared quotes for the same pair at different sizes. The bigger order moved the price more because the pool was shallow.</p>
-              </article>
-              <article class="thesis">
-                <header><span class="thesis-avatar" aria-hidden="true">O</span><span>@orbit</span><span class="thesis-topic">Solana</span></header>
-                <h3>Why I use Devnet</h3>
-                <p>I use test funds to check which address receives the tokens and what the wallet shows if the swap fails.</p>
-              </article>
-              <article class="thesis">
-                <header><span class="thesis-avatar" aria-hidden="true">L</span><span>@lina</span><span class="thesis-topic">Markets</span></header>
-                <h3>Breaking down a red day</h3>
-                <p>I separated price moves from deposits and withdrawals. That made it easier to see which positions fell the most.</p>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
+      <div class="theses-stage" id="feed-preview"></div>
     </section>
 
     <section class="faq section wrap" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Frequently asked questions</h2>
       <div>
-        <details><summary>Can I trade now?</summary><p>You can try the interface in this demo. The wallet and swap prototype is planned for Solana Devnet.</p></details>
-        <details><summary>Do I have to enter a key to trade?</summary><p>The app will sign your buys and sells on a trusted device. You’ll only need your recovery code when restoring your wallet.</p></details>
-        <details><summary>Where do the proceeds go when I sell?</summary><p>USDC proceeds will go back to the same Eukleia wallet.</p></details>
+        <details><summary>How do I try Eukleia?</summary><p>Choose Login and create a demo profile with a display name. If you already have a profile, choose My profile and then Open demo. You can explore the app without connecting a wallet.</p></details>
+        <details><summary>Does the demo use real money?</summary><p>No. Trades use a simulated USDC balance. Orders stay in the demo and never reach a blockchain.</p></details>
+        <details><summary>What can I find in Explore?</summary><p>Trending lists tokens with price charts, liquidity, volume and holder counts. Select a column heading to sort, then select it twice more to reset the order.</p></details>
+        <details><summary>How do I follow a trader?</summary><p>Open a trader’s profile from Feed and choose Follow. In Shorts, use the plus sign on the creator’s avatar.</p></details>
+        <details><summary>How do I navigate Shorts?</summary><p>Swipe up or down on your phone, or use the arrow keys on a computer. Tap the video to pause or resume playback.</p></details>
+        <details><summary>Where do my proceeds go after a sale?</summary><p>The demo adds the proceeds to your available USDC balance. You can use that balance for your next simulated trade.</p></details>
       </div>
     </section>
 
     <footer class="footer wrap">
-      <a class="brand" href="#top"><img class="mark" src="eukleia-logo.jpg" alt="">Eukleia</a>
-      <span>A trading app demo for Solana</span>
+      <div class="footer-main">
+        <div><a class="brand" href="#top"><svg class="header-symbol" viewBox="147 164 702 702" aria-hidden="true" fill="#faf9ff">
+        <path d="M197 662C135 570 144 421 214 328C264 261 337 228 399 237C435 241 446 269 417 292C348 350 344 417 360 509C368 555 400 608 380 646C353 701 248 706 197 662Z"/>
+        <path d="M539 165C639 154 794 247 831 379C853 457 833 523 805 557C787 579 756 575 751 544C734 442 658 396 551 373C491 360 461 350 453 313C441 254 486 187 539 165Z"/>
+        <path d="M799 710C748 813 610 881 488 861C417 849 354 804 330 749C314 715 335 692 365 703C454 736 526 705 612 613C654 567 684 547 726 566C774 587 808 650 799 710Z"/>
+      </svg>Eukleia</a>
+          <p>Trade with confidence.</p></div>
+        <nav aria-label="Product"><b>Product</b><a href="#features">Features</a><a href="#theses">Feed</a><a href="#landing-shorts">Shorts</a></nav>
+        <nav aria-label="Resources"><b>Resources</b><a href="#networks">Networks</a><a href="#security">Wallet security</a><a href="#faq">FAQ</a></nav>
+        <button type="button" class="button button-primary" data-open-demo aria-haspopup="dialog" aria-controls="registration">Try the demo ↗</button>
+      </div>
+      <div class="footer-base"><span>© 2026 Eukleia</span><span>Demo only. No real funds are used.</span><a href="#top">Back to top ↑</a></div>
     </footer>
   </main>
 
