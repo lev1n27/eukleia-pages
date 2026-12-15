@@ -18965,7 +18965,10 @@ function m4() {
             ] }),
             /* @__PURE__ */ n.jsxs("button", { type: "button", className: "login-provider", disabled: k || !x.apple, onClick: () => J("apple"), children: [
               /* @__PURE__ */ n.jsx("svg", { width: "20", height: "20", viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", children: /* @__PURE__ */ n.jsx("path", { d: "M17.05 12.54c-.03-2.57 2.1-3.82 2.2-3.88-1.2-1.75-3.07-1.99-3.72-2.01-1.57-.16-3.09.94-3.89.94-.81 0-2.04-.92-3.37-.89-1.71.03-3.31 1.02-4.19 2.55-1.81 3.14-.46 7.76 1.27 10.3.87 1.24 1.88 2.62 3.21 2.57 1.3-.05 1.78-.83 3.35-.83 1.55 0 1.99.83 3.35.8 1.4-.02 2.28-1.24 3.11-2.49.99-1.44 1.39-2.85 1.41-2.92-.03-.01-2.7-1.03-2.73-4.14zM14.51 4.99c.69-.86 1.17-2.03 1.04-3.21-1.01.05-2.28.7-3.01 1.54-.65.74-1.22 1.95-1.07 3.09 1.14.08 2.32-.57 3.04-1.42z" }) }),
-              "Sign in with Apple"
+              /* @__PURE__ */ n.jsxs("span", { children: [
+                "Sign in with Apple",
+                !x.apple && /* @__PURE__ */ n.jsx("small", { className: "apple-status", children: "Currently unavailable" })
+              ] })
             ] }),
             a ? /* @__PURE__ */ n.jsxs(n.Fragment, { children: [
               /* @__PURE__ */ n.jsxs("button", { className: "login-provider", onClick: () => G("site"), children: [
@@ -18978,7 +18981,7 @@ function m4() {
               Ed && " · Invite only"
             ] })
           ] }),
-          (!x.email || !x.google || !x.apple) && /* @__PURE__ */ n.jsx("small", { className: "login-notice", children: "Dimmed sign-in options are not connected yet." }),
+          (!x.email || !x.google) && /* @__PURE__ */ n.jsx("small", { className: "login-notice", children: "Dimmed sign-in options are not connected yet." }),
           /* @__PURE__ */ n.jsxs("p", { className: "login-bottom", children: [
             g === "login" ? "Don't have an account?" : "Already have an account?",
             " ",

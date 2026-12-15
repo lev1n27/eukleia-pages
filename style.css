@@ -542,3 +542,5 @@ details p { margin: 12px 0 2px; }
 .login-panel .login-message {margin:12px 0 22px}
 .login-guests {display:flex;justify-content:center;gap:18px;margin-top:14px}
 .login-panel form+.login-link {display:block;margin:14px auto}
+.login-provider .apple-status {display:block;font-size:.73rem;font-weight:500;line-height:1.2}
+.login-panel .login-provider:disabled:has(.apple-status) {opacity:.78;background:#d1d5db}
