@@ -11,9 +11,9 @@
   <link rel="preload" href="fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css?v=239347f3e0f3">
-  <link rel="stylesheet" href="hero-assets/grid-hero.css?v=9755f2d565e6">
+  <link rel="stylesheet" href="hero-assets/grid-hero.css?v=b4034371d45a">
   <script src="app.js?v=0ef79bf9192c" defer></script>
-  <script type="module" src="hero-assets/grid-hero.js?v=d24959e1f20a"></script>
+  <script type="module" src="hero-assets/grid-hero.js?v=205298b04751"></script>
 </head>
 <body>
   <header class="header wrap">
@@ -75,12 +75,12 @@
     <section class="faq section wrap" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Frequently asked questions</h2>
       <div>
-        <details id="faq-start"><summary>How do I try Eukleia?</summary><p>Choose Login to sign in, or explore the demo without connecting a wallet.</p><button class="button" type="button" data-launch-demo>Try demo</button></details>
-        <details id="faq-funds"><summary>Does the demo use real money?</summary><p>No. Trades use a simulated USDC balance. Orders stay in the demo and never reach a blockchain.</p></details>
+        <details id="faq-start"><summary>How do I try Eukleia?</summary><p>Choose Login to sign in, or try paper trading without connecting a wallet.</p><button class="button" type="button" data-launch-demo>Try paper trading</button></details>
+        <details id="faq-funds"><summary>Does paper trading use real money?</summary><p>No. Trades use a simulated USDC balance. Orders are simulated and never reach a blockchain.</p></details>
         <details id="faq-explore"><summary>What can I find in Explore?</summary><p>Trending lists tokens with price charts, liquidity, volume and holder counts. Select a column heading to sort, then select it twice more to reset the order.</p></details>
         <details id="faq-follow"><summary>How do I follow a trader?</summary><p>Open a trader’s profile from Feed and choose Follow. In Shorts, use the plus sign on the creator’s avatar.</p></details>
         <details id="faq-shorts"><summary>How do I navigate Shorts?</summary><p>Swipe up or down on your phone, or use the arrow keys on a computer. Tap the video to pause or resume playback.</p></details>
-        <details id="faq-proceeds"><summary>Where do my proceeds go after a sale?</summary><p>The demo adds the proceeds to your available USDC balance. You can use that balance for your next simulated trade.</p></details>
+        <details id="faq-proceeds"><summary>Where do my proceeds go after a sale?</summary><p>Paper trades add the proceeds to your available USDC balance. You can use that balance for your next simulated trade.</p></details>
       </div>
     </section>
 
@@ -119,7 +119,7 @@
         <nav aria-label="Help">
           <b>Help</b>
           <a href="#faq-start">Getting started</a>
-          <a href="#faq-funds">Demo funds</a>
+          <a href="#faq-funds">Practice funds</a>
           <a href="#faq">FAQ</a>
         </nav>
       </div>
@@ -128,8 +128,8 @@
 
   <dialog id="trade-demo" class="trade-card" aria-labelledby="demo-heading">
     <form method="dialog">
-      <h2 id="demo-heading">Trade demo</h2>
-      <button aria-label="Close trade demo">×</button>
+      <h2 id="demo-heading">Paper trading</h2>
+      <button aria-label="Close paper trading">×</button>
     </form>
     <div class="switch" aria-label="Trade direction">
       <button type="button" class="active" data-direction="buy" aria-pressed="true">Buy</button>
