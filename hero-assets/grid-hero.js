@@ -25717,7 +25717,7 @@ async function Pb() {
   const { data: l } = await Dn.getUser();
   return l.user ? { account: Ih(l.user), recovery: !1, enter: !1 } : null;
 }
-const gh = "eukleia.demo.profile", Mc = location.hostname.endsWith(".github.io") || location.hostname.endsWith(".vercel.app") || ["localhost", "127.0.0.1"].includes(location.hostname), Mb = { login: "Welcome Back", signup: "Create account", forgot: "Reset password", recovery: "New password", demo: "Create demo profile" }, Ob = { login: "Sign In", signup: "Sign Up", forgot: "Send reset link", recovery: "Save password", demo: "Create demo profile" };
+const gh = "eukleia.demo.profile", Mc = location.hostname.endsWith(".github.io") || location.hostname.endsWith(".vercel.app") || ["eukleia.live", "www.eukleia.live", "localhost", "127.0.0.1"].includes(location.hostname), Mb = { login: "Welcome Back", signup: "Create account", forgot: "Reset password", recovery: "New password", demo: "Create demo profile" }, Ob = { login: "Sign In", signup: "Sign Up", forgot: "Send reset link", recovery: "Save password", demo: "Create demo profile" };
 function Db() {
   const [r, n] = P.useState(() => {
     try {
